@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Chessboard Embed</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/chessboardjs@1.0.0/dist/chessboard.min.css">
+<style>
+body { display:flex; justify-content:center; align-items:center; height:100vh; margin:0; background:#f0f0f0; }
+#board { width:600px; height:600px; }
+</style>
+</head>
+<body>
+<div id="board"></div>
+<script src="https://cdn.jsdelivr.net/npm/chess.js@1.0.0/dist/chess.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chessboardjs@1.0.0/dist/chessboard.min.js"></script>
+<script>
+  Chessboard('board', {
+    draggable: true,
+    position: 'start',
+    pieceTheme: 'https://cdn.jsdelivr.net/npm/chessboardjs@1.0.0/dist/img/chesspieces/wikipedia/{piece}.png'
+  });
+</script>
+</body>
+</html>
